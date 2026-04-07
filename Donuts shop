@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rise N Shine Donuts 98th/Slide</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff8f0;
+}
+header {
+    background: #ff9f43;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav {
+    background: #ffb347;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+.hero h1 {
+    font-size: 36px;
+}
+.menu, .contact {
+    padding: 30px;
+    text-align: center;
+}
+.menu-item {
+    background: white;
+    margin: 10px auto;
+    padding: 15px;
+    max-width: 300px;
+    border-radius: 10px;
+}
+button {
+    background: #ff9f43;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+footer {
+    background: #ff9f43;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Rise N Shine Donuts 98th/Slide</h1>
+    <p>Fresh Donuts Every Morning 🍩</p>
+</header>
+
+<nav>
+    <a href="#menu">Menu</a>
+    <a href="#order">Order Online</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Welcome to Your Favorite Donut Shop</h1>
+    <p>Made fresh daily from 5:00 AM – 12:30 PM</p>
+    <button onclick="document.getElementById('order').scrollIntoView()">Order Now</button>
+</section>
+
+<section id="menu" class="menu">
+    <h2>Our Menu</h2>
+
+    <div class="menu-item">
+        <h3>Single Donut</h3>
+        <p contenteditable="true">$2.30</p>
+    </div>
+
+    <div class="menu-item">
+        <h3>Half Dozen</h3>
+        <p contenteditable="true">$12.99</p>
+    </div>
+
+    <div class="menu-item">
+        <h3>Dozen</h3>
+        <p contenteditable="true">$25.99</p>
+    </div>
+
+</section>
+
+<section id="order" class="menu">
+    <h2>Order Online</h2>
+    <p>Click below to place your order!</p>
+    <button onclick="alert('Online ordering coming soon!')">Start Order</button>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>📍 5207 98th St #600, Lubbock, TX</p>
+    <p>📞 806-993-3356</p>
+    <p>⏰ 5:00 AM – 12:30 PM</p>
+</section>
+
+<footer>
+    <p>© 2026 Rise N Shine Donuts 98th/Slide</p>
+</footer>
+
+</body>
+</html>
